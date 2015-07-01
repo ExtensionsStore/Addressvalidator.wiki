@@ -1,0 +1,1 @@
+<a href="http://www.addressdoctor.com/en/international-address-validation/cloud.html#fbid=wLmbiTDswjb">Address Doctor</a> validates international addresses. This is a paid service. Visit their <a href="http://www.addressdoctor.com/en/international-address-validation/cloud.html#fbid=wLmbiTDswjb">website</a> and fill out their contact form and some one will contact you.
