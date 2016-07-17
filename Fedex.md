@@ -4,5 +4,7 @@ Go to <a href="http://www.fedex.com/us/developer/web-services/">Fedex Web Servic
 
 ![Fedex Settings](https://github.com/aydus/Addressvalidator/blob/master/md/fedex.png)
 
+If you have development credentials, select Sandbox mode.
+
 To get access to the Fedex's address validation services, you will also need to be certified for _Advanced Services without Label Certification._ Call up Fedex, ask for Web Services department and ask to speak to an integration consultant. Tell the consultant you want to be certified for _Advanced Services without Label Certification._ They may take up to a day.
 
