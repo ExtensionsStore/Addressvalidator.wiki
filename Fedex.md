@@ -1,6 +1,10 @@
 Fedex
 -----
-Go to <a href="http://www.fedex.com/us/developer/web-services/">Fedex Web Services</a> and move to Development. Once complete, you will be shown a webpage containing your password and you will receive an email with the meter number and authentication key. Go into your admin under System -> Configuration -> Sales -> Shipping Methods -> Fedex and enter in your Fedex account number, meter number, key and password:
+Go to <a href="http://www.fedex.com/us/developer/web-services/">Fedex Web Services</a> and move to Development. 
+
+![Fedex Web Services](https://github.com/aydus/Addressvalidator/blob/master/md/fedex-web-services.png)
+
+Once complete, you will be shown a webpage containing your password and you will receive an email with the meter number and authentication key. Go into your admin under System -> Configuration -> Sales -> Shipping Methods -> Fedex and enter in your Fedex account number, meter number, key and password:
 
 ![Fedex Settings](https://github.com/aydus/Addressvalidator/blob/master/md/fedex.png)
 
