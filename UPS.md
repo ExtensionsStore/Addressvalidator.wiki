@@ -5,4 +5,4 @@ Go to the UPS Developer Center and request an access key: <a href="https://www.u
 ![UPS](https://github.com/aydus/Addressvalidator/blob/master/md/ups.png)
 
 Per the UPS Developer terms of service, the UPS logo must be visible on your site. Logo images can be found under
-skin/frontend/base/default/images/aydus/addressvalidator/LOGO_L.gif.
+skin/frontend/base/default/images/extensions_store/addressvalidator/LOGO_L.gif.
